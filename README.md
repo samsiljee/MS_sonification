@@ -17,4 +17,5 @@ I would like to extend this project so that an entire MS run can be sonified usi
 - Generate tones from publicly available metabolite spectra
 - Ability to sum synthesis from different wave forms, perhaps even subtraction, or other mathematical operations
 - Add support for phase input of some kind, could also be used to remove the transient at the start of the tone
-
+- Ability to break up the tone sonification in time chunks, this is to support crashing on long tone generation, and for exploring sounds say 1 hour in to the tone
+- Harmonic tone synthesis method: take the tallest peak as the root, then have each peak with higher m/z sequentially as the overtones, lower m/z as "undertones"? Do this with a sequence of 2^x with x as whole numbers or fractions, with 1 landing on the tallest peak - can also specify a root frequency, or take the root from m/z of tallest peak

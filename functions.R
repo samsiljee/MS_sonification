@@ -92,7 +92,7 @@ advanced_spectrum_to_tone <- function(
     spectrum,
     duration = 1,
     sampling_rate = 44100,
-    segment_duration = 10,
+    segment_duration = 3,
     filter_mz = FALSE,
     filter_threshold = 0.5,
     scale = FALSE,
